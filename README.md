@@ -3,17 +3,21 @@
 Python Backend Developer. Разрабатываю backend-приложения и REST API на Python, Django и Django REST Framework.
 
 🎓 Студент магистратуры УрФУ — «Программная инженерия цифровых решений»
-🎓 Выпускник направления «Информатика и вычислительная техника»
+
+🎓 Выпускник МАИ направления «Информатика и вычислительная техника»
+
 💻 Обучаюсь на программе «Python-разработчик» в Яндекс Практикуме
+
 🔎 Открыт к стажировкам и позициям Junior Python Backend Developer
 
 ## 🛠 Технологии
 
-**Backend:** Python, Django, Django REST Framework, Flask, REST API
-**Databases:** PostgreSQL, SQL, SQLite, Django ORM
-**Tools:** Git, GitHub, Docker, Docker Compose, Swagger / OpenAPI
-**Infrastructure:** Linux, Windows Server, HTTP/HTTPS, TCP/IP, DNS, Nginx
-**AI/ML:** GigaChat API, RuBERT, E5 embeddings
+- **Backend:** Python, Django, Django REST Framework, Flask, REST API
+- **Databases:** PostgreSQL, SQL, SQLite, Django ORM
+- **Async & Cache:** Celery, Redis
+- **Tools:** Git, GitHub, Docker, Docker Compose, Swagger / OpenAPI
+- **Infrastructure:** Linux, Windows Server, HTTP/HTTPS, TCP/IP, DNS, Nginx
+- **AI/ML:** GigaChat API, RuBERT, E5 embeddings
 
 ## 🚀 Проекты
 
