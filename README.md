@@ -1,68 +1,49 @@
-# Привет! Я Матвей 👋
+# Привет, я Матвей!
 
-Python Backend Developer. Разрабатываю backend-приложения и REST API на Python, Django и Django REST Framework.
+**Python Backend Developer | FastAPI · Django · PostgreSQL**
 
-🎓 Студент магистратуры УрФУ — «Программная инженерия цифровых решений»
+3+ года опыта разработки в учебных, командных и самостоятельных проектах, а также более двух лет профессионального опыта системным инженером. Разрабатываю REST API, проектирую модели данных, пишу тесты и интегрирую внешние сервисы. Учусь в магистратуре УрФУ на направлении «Программная инженерия цифровых решений», окончил МАИ и продолжаю курс Python-разработки в Яндекс Практикуме.
 
-🎓 Выпускник МАИ направления «Информатика и вычислительная техника»
+Открыт к позициям Python Backend и стажировкам, в том числе к задачам на стыке backend и AI.
 
-💻 Обучаюсь на программе «Python-разработчик» в Яндекс Практикуме
+## Стек
 
-🔎 Открыт к стажировкам и позициям Junior Python Backend Developer
+- **Backend:** Python, FastAPI, Django, DRF, Pydantic, asyncio, REST API, OpenAPI
+- **Данные:** PostgreSQL, SQL, SQLAlchemy, Alembic, Django ORM, Redis, Celery
+- **Инструменты:** Git, pytest, Docker, Docker Compose, GitHub Actions, CI/CD, Linux, Nginx
+- **AI:** GigaChat API, RuBERT, E5 embeddings, NLP
 
-## 🛠 Технологии
+## Проекты
 
-- **Backend:** Python, Django, Django REST Framework, Flask, REST API
-- **Databases:** PostgreSQL, SQL, SQLite, Django ORM
-- **Async & Cache:** Celery, Redis
-- **Tools:** Git, GitHub, Docker, Docker Compose, Swagger / OpenAPI
-- **Infrastructure:** Linux, Windows Server, HTTP/HTTPS, TCP/IP, DNS, Nginx
-- **AI/ML:** GigaChat API, RuBERT, E5 embeddings
+### Mock Platform
+Командный проект в УрФУ — платформа создания и управления API-заглушками.
+- Реализовал REST API для конфигураций заглушек на FastAPI, Pydantic и SQLAlchemy.
+- Разработал атомарный пакетный импорт с политиками skip/overwrite и откатом транзакции при ошибке.
+- Реализовал защиту от конкурентных изменений, написал интеграционные тесты; PR прошёл ревью и влит в develop.
 
-## 🚀 Проекты
+**Стек:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest, Docker.
 
-### 🍽 Foodgram
+### Review Analyzer
+Дипломный проект — сервис аналитики отзывов маркетплейсов.
+- Сбор отзывов через API и пакетная обработка с Celery/Redis.
+- Анализ тональности RuBERT, группировка похожих отзывов по E5, сводки и рекомендации через GigaChat API.
 
-REST API сервиса для публикации рецептов на Django REST Framework.
+**Стек:** Django, PostgreSQL, Celery, Redis, NLP, GigaChat.
 
-* рецепты, теги и ингредиенты;
-* аутентификация и разграничение прав;
-* подписки на авторов и избранное;
-* список покупок;
-* фильтрация и короткие ссылки;
-* работа со связанными моделями данных.
+### Foodgram
+REST API для сервиса публикации рецептов: подписки, избранное, список покупок, фильтрация, аутентификация и разграничение прав.
 
-**Стек:** Python, Django, DRF, PostgreSQL, Docker
+**Стек:** Django, DRF, PostgreSQL, Docker.
 
-### 🤖 Сервис анализа отзывов
+### [Blogicum](https://github.com/Matvey53/blogicum-django_project)
+Блог-платформа с публикациями, комментариями, CRUD и управлением доступом.
 
-Дипломный проект — backend-сервис для автоматического анализа отзывов с использованием AI/LLM.
+### [FunWorld Hackathon — VK/MAX](https://github.com/Matvey53/FunWorldHackathon)
+Командный прототип бота для тайм-менеджмента: естественно-языковые запросы на напоминания, планирование доставки и интеграция GigaChat.
 
-* сбор и асинхронная обработка отзывов;
-* анализ тональности и тематик;
-* обработка текстов с RuBERT и E5 embeddings;
-* генерация сводок и рекомендаций через GigaChat API;
-* обработка фоновых задач через Celery + Redis.
+## Профессиональный опыт
+Более двух лет сопровождал серверы, базы данных, сети и веб-сервисы, контролировал доступность, диагностировал инциденты и восстанавливал работоспособность. Этот опыт помогает осмысленно работать с эксплуатацией и надёжностью backend-сервисов.
 
-**Стек:** Python, Django, PostgreSQL, Celery, Redis, GigaChat API, RuBERT, E5
-
-### 📝 Blogicum
-
-Блог-платформа на Python/Django: публикации, комментарии, CRUD, аутентификация и разграничение прав пользователей.
-
-🔗 https://github.com/Matvey53/blogicum-django_project
-
-## 💼 Опыт
-
-Работаю системным инженером: администрирую серверы, базы данных, сети и веб-сервисы, занимаюсь диагностикой и устранением технических проблем.
-
-Опыт эксплуатации IT-инфраструктуры помогает учитывать при backend-разработке вопросы развёртывания, диагностики и стабильной работы сервисов.
-
-## 🏆 Дополнительный опыт
-
-Участвовал в хакатоне VK и MAX. В составе команды разрабатывал чат-бота для тайм-менеджмента с планированием уведомлений и интеграцией GigaChat API.
-
-## 📫 Контакты
-
-**Email:** [mateusvip1012@gmail.com](mailto:mateusvip1012@gmail.com)
-**Telegram:** https://t.me/mateusvip
+## Контакты
+- Telegram: [@mateusvip](https://t.me/mateusvip)
+- Email: mateusvip1012@gmail.com
