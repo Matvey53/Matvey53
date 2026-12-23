@@ -15,6 +15,8 @@
 
 ## Проекты
 
+[Подробнее о моём вкладе и архитектуре Mock Platform и Review Analyzer](CASE_STUDIES.md)
+
 ### Mock Platform
 Командный проект в УрФУ — платформа создания и управления API-заглушками.
 - Реализовал REST API для конфигураций заглушек на FastAPI, Pydantic и SQLAlchemy.
