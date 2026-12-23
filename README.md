@@ -30,7 +30,10 @@
 
 **Стек:** Django, PostgreSQL, Celery, Redis, NLP, GigaChat.
 
-### Foodgram
+### [Shop WB-Tech](https://github.com/Matvey53/Shop_WB-Tech)
+REST API интернет-магазина на Django REST Framework: JWT-аутентификация, каталог, корзина, оформление заказа с проверкой остатков и баланса, Docker Compose, Swagger и тесты.
+
+### [Foodgram](https://github.com/Matvey53/foodgram)
 REST API для сервиса публикации рецептов: подписки, избранное, список покупок, фильтрация, аутентификация и разграничение прав.
 
 **Стек:** Django, DRF, PostgreSQL, Docker.
